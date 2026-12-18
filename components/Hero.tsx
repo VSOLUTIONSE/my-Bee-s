@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
                   <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="8" fill="none" />
                 </svg>
               </span>,<br />
-              <span className="text-gray-500">Digital Marketer & VA.</span>
+              <span className="text-gray-500">Social Media Management & VA.</span>
             </h1>
             
             <p className="text-lg text-gray-600 max-w-lg leading-relaxed">
